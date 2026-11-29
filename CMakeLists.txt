@@ -73,11 +73,7 @@ string(SHA256 LIBTORRENT_PATCHES_HASH "${LIBTORRENT_PATCHES_HASH}")
 # FetchContent only runs the patch step again when the command changes, so the hash goes into it
 FetchContent_Declare(
     LibtorrentRasterbar
-    URL https://github.com/arvidn/libtorrent/releases/download/v2.1.2/libtorrent-rasterbar-2.1.2.tar.gz
-    PATCH_COMMAND ${CMAKE_COMMAND}
-        -DPATCH_DIR=${CMAKE_CURRENT_SOURCE_DIR}/patches/libtorrent
-        -DPATCHES_HASH=${LIBTORRENT_PATCHES_HASH}
-        -P ${CMAKE_CURRENT_SOURCE_DIR}/cmake/ApplyPatches.cmake
+    URL https://github.com/arvidn/libtorrent/releases/download/v2.1.3/libtorrent-rasterbar-2.1.3.tar.gz
     EXCLUDE_FROM_ALL
 )
 
